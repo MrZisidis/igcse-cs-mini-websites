@@ -95,12 +95,23 @@
                 <span class="text-slate-800 font-semibold">Algorithms</span>
             </div>
             <!-- In-page section links -->
-            <nav class="hidden md:flex items-center gap-6">
-                <a href="#searching" class="text-slate-600 hover:text-sky-600 font-semibold text-sm">Searching</a>
-                <a href="#sorting" class="text-slate-600 hover:text-sky-600 font-semibold text-sm">Sorting</a>
-                <a href="#efficiency" class="text-slate-600 hover:text-sky-600 font-semibold text-sm">Efficiency</a>
-                <a href="#exam-drill" class="bg-blue-600 text-white px-3 py-1.5 rounded-md font-bold text-xs hover:bg-blue-700 transition">Exam Drill</a>
-            </nav>
+            <div class="flex items-center gap-4">
+                <nav class="hidden md:flex items-center gap-6">
+                    <a href="#searching" class="text-slate-600 hover:text-sky-600 font-semibold text-sm">Searching</a>
+                    <a href="#sorting" class="text-slate-600 hover:text-sky-600 font-semibold text-sm">Sorting</a>
+                    <a href="#efficiency" class="text-slate-600 hover:text-sky-600 font-semibold text-sm">Efficiency</a>
+                    <a href="#exam-drill" class="bg-blue-600 text-white px-3 py-1.5 rounded-md font-bold text-xs hover:bg-blue-700 transition">Exam Drill</a>
+                </nav>
+                <button type="button" data-cs-search-trigger
+                    class="inline-flex items-center gap-2 rounded-lg border border-slate-300 bg-white/90 px-3 py-1.5 text-sm font-semibold text-slate-700 shadow-sm transition hover:border-sky-400 hover:text-sky-700 focus:outline-none focus:ring-2 focus:ring-sky-500/40"
+                    aria-label="Search CS Hub">
+                    <svg class="h-4 w-4 text-slate-500" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 1 0 3.473 9.766l3.63 3.63a.75.75 0 1 0 1.06-1.06l-3.63-3.63A5.5 5.5 0 0 0 9 3.5ZM5 9a4 4 0 1 1 8 0 4 4 0 0 1-8 0Z" clip-rule="evenodd" />
+                    </svg>
+                    <span>Search</span>
+                    <kbd class="hidden lg:inline-flex items-center rounded border border-slate-200 bg-slate-100 px-1.5 py-0.5 text-[11px] font-medium text-slate-500">Ctrl+K</kbd>
+                </button>
+            </div>
         </div>
     </header>
 
@@ -472,6 +483,7 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
     </script>
+    <script src="/assets/search.js" defer></script>
 </body>
 
 </html>

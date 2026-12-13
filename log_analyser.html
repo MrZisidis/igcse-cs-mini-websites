@@ -94,10 +94,21 @@
                 <span class="text-neutral-800 font-semibold">Log Analyser</span>
             </div>
             <!-- In-page section links -->
-            <nav class="hidden md:flex items-center gap-6">
-                <a href="index.html#projects" class="text-neutral-600 hover:text-teal-600 font-semibold text-sm">Projects</a>
-                <a href="python_playground.html" class="text-teal-600 hover:text-teal-800 font-bold text-sm">Python Playground 🐍</a>
-            </nav>
+            <div class="flex items-center gap-4">
+                <nav class="hidden md:flex items-center gap-6">
+                    <a href="index.html#projects" class="text-neutral-600 hover:text-teal-600 font-semibold text-sm">Projects</a>
+                    <a href="python_playground.html" class="text-teal-600 hover:text-teal-800 font-bold text-sm">Python Playground 🐍</a>
+                </nav>
+                <button type="button" data-cs-search-trigger
+                    class="inline-flex items-center gap-2 rounded-lg border border-neutral-300 bg-white/90 px-3 py-1.5 text-sm font-semibold text-neutral-700 shadow-sm transition hover:border-teal-400 hover:text-teal-700 focus:outline-none focus:ring-2 focus:ring-teal-500/40"
+                    aria-label="Search CS Hub">
+                    <svg class="h-4 w-4 text-neutral-500" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                        <path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 1 0 3.473 9.766l3.63 3.63a.75.75 0 1 0 1.06-1.06l-3.63-3.63A5.5 5.5 0 0 0 9 3.5ZM5 9a4 4 0 1 1 8 0 4 4 0 0 1-8 0Z" clip-rule="evenodd" />
+                    </svg>
+                    <span>Search</span>
+                    <kbd class="hidden lg:inline-flex items-center rounded border border-neutral-200 bg-neutral-100 px-1.5 py-0.5 text-[11px] font-medium text-neutral-500">Ctrl+K</kbd>
+                </button>
+            </div>
         </div>
     </header>
 
@@ -568,6 +579,7 @@ if __name__ == "__main__":
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
     </script>
+    <script src="/assets/search.js" defer></script>
 </body>
 
 </html>
